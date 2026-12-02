@@ -60,7 +60,7 @@ Before installing and running RecipeWise, ensure you have the following:
 ### Save Favorites 
 1. Click the Add to Favorites button on the recipe details page.
 2. The application redirects you to the Favorites page, where the saved recipe is displayed. 
-3. A notification will confirm that the recipe was saved.
+3. A confirmation message is displayed, and the recipe appears on the Favorites page.
    <img width="1496" height="715" alt="Save-Favorites" src="https://github.com/user-attachments/assets/55e09721-374a-43c4-83ba-e52928d9d7b8" />
 
 ### Remove Favorites 
