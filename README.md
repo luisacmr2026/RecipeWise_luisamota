@@ -15,8 +15,9 @@ RecipeWise is a web application designed to make cooking easier and more enjoyab
 - TheMealDB API
   - RecipeWise uses TheMealDB API to retrieve recipe information. No additional installation or API key is required from the user.
 - Supabase
-  - The application is configured to connect to the project's Supabase database using environment variables stored in a .env file. End users do
-    not need to create a Supabase account or modify these values. 
+  - RecipeWise uses Supabase for data storage. The application reads the Supabase URL and API key from environment variables stored in a .env
+    file. The .env file is not included in the GitHub repository because it contains project-specific credentials and is excluded through
+    .gitignore.
   
 ## Installation 
 ### Prerequisites 
@@ -27,9 +28,11 @@ Before installing and running RecipeWise, ensure you have the following:
 1. Download or clone the RecipeWise project files to your computer. 
 2. Open a terminal and navigate to the project folder.
 3. Install the required packages: pip install flask requests supabase python-dotenv
-4. Ensure the .env file is included in the project directory and contains the necessary Supabase credentials. 
+4. Create a .env file in the project root folder and add:
     - Supabase_URL= ”https://abjgsrimmsyjgvjxezyy.supabase.co”
     - Supabase_Key= “sb_publishable_pKS7XPkqFelBFTbtlDX20w_0cPvVaj2”
+    **Note:** For security reasons, the .env file is not included in the GitHub repository because it is listed in .gitignore. The Supabase
+      credentials must be provided separately.
 5. Run the application: python3 main.py
 6. Open a web browser and go to: http://127.0.0.1:5001/
 7. The RecipeWise homepage should appear. You can now search for recipes, view recipe details, and save favorite recipes. 
