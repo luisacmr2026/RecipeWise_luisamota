@@ -37,20 +37,31 @@ Before installing and running RecipeWise, ensure you have the following:
 2. Enter a recipe name in the search bar.
 3. Click Search.
 4. Matching recipes are displayed.
-5. If no matching recipes are found, RecipeWise displays a message prompting the user to try a different search term. 
+5. If no matching recipes are found, RecipeWise displays a message prompting the user to try a different search term.
+   <img width="1510" height="745" alt="Search-Page" src="https://github.com/user-attachments/assets/fa4f642c-7ca6-431c-a7b4-a811acb35802" />
+   <img width="1505" height="752" alt="Search-Results" src="https://github.com/user-attachments/assets/93a00cd3-a78e-4b2f-a5fb-b0a59e6805e6" />
+   <img width="1511" height="745" alt="Error" src="https://github.com/user-attachments/assets/a6f05ec8-1238-4700-a521-5ef4a4f31523" />
+
 ### View Recipe Details 
 1. From the results list, click a recipe card.
 2. The Recipe Details page opens.
-3. Review ingredients and instructions. 
+3. Review ingredients and instructions.
+   <img width="1512" height="765" alt="Recipe Detail Page" src="https://github.com/user-attachments/assets/ee80d1a4-dbbc-41a4-af41-2eb39f9ea1cd" />
+
 ### Save Favorites 
 1. Click the <Add to Favorites> button on the recipe you want to save. 
 2. The application redirects you to the Favorites page, where the saved recipe is displayed. 
 3. A notification will confirm that the recipe was saved.
+   <img width="1496" height="715" alt="Save-Favorites" src="https://github.com/user-attachments/assets/55e09721-374a-43c4-83ba-e52928d9d7b8" />
+
 ### Remove Favorites 
 1. Open the Favorites page. 
 2. Click the filled-heart icon. 
 3. The recipe disappears from the list. 
 4. A notification will confirm the recipe was deleted.
+   
+   <img width="1502" height="760" alt="No-Favorites" src="https://github.com/user-attachments/assets/5476ebba-a02d-4790-9229-51ea8bb5b514" />
+
 
 ## Known Limitations 
 - Recipe data is provided by TheMealDB. If the API is unavailable, recipe searches may not return results. 
