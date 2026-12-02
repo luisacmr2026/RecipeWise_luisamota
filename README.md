@@ -27,7 +27,7 @@ Before installing and running RecipeWise, ensure you have the following:
 ### Installation Steps 
 1. Download or clone the RecipeWise project files to your computer. 
 2. Open a terminal and navigate to the project folder.
-3. Install the required packages: pip install flask requests supabase python-dotenv
+3. Install the required packages: pip install -r requirements.txt
 4. Create a .env file in the project root folder and add:
     - Supabase_URL= ”https://abjgsrimmsyjgvjxezyy.supabase.co”
     - Supabase_Key= “sb_publishable_pKS7XPkqFelBFTbtlDX20w_0cPvVaj2”
