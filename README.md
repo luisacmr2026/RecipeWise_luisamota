@@ -67,7 +67,7 @@ Before installing and running RecipeWise, ensure you have the following:
 1. Open the Favorites page. 
 2. Click the filled-heart icon. 
 3. The recipe disappears from the list. 
-4. A notification will confirm the recipe was deleted.
+4. A notification will confirm the recipe was removed from Favorites.
    
    <img width="1502" height="760" alt="No-Favorites" src="https://github.com/user-attachments/assets/5476ebba-a02d-4790-9229-51ea8bb5b514" />
 
