@@ -13,7 +13,10 @@ RecipeWise is a web application designed to make cooking easier and more enjoyab
 - Python
 - Flask
 - TheMealDB API
+  - RecipeWise uses TheMealDB API to retrieve recipe information. No additional installation or API key is required from the user.
 - Supabase
+  - The application is configured to connect to the project's Supabase database using environment variables stored in a .env file. End users do
+    not need to create a Supabase account or modify these values. 
   
 ## Installation 
 ### Prerequisites 
