@@ -27,7 +27,7 @@ Before installing and running RecipeWise, ensure you have the following:
 ### Installation Steps 
 1. Download or clone the RecipeWise project files to your computer. 
 2. Open a terminal and navigate to the project folder.
-3. Install the required packages: pip install -r requirements.txt
+3. Install the required packages: _pip install -r requirements.txt_
 4. Create a .env file in the project root folder and add:
     - Supabase_URL= ”https://abjgsrimmsyjgvjxezyy.supabase.co”
     - Supabase_Key= “sb_publishable_pKS7XPkqFelBFTbtlDX20w_0cPvVaj2”
@@ -36,7 +36,7 @@ Before installing and running RecipeWise, ensure you have the following:
   > For security reasons, the .env file is not included in the GitHub repository because it is listed in .gitignore. The Supabase
     credentials must be provided separately.
 
-5. Run the application: python3 main.py
+5. Run the application: _python3 main.py_
 6. Open a web browser and go to: http://127.0.0.1:5001/
 7. The RecipeWise homepage should appear. You can now search for recipes, view recipe details, and save favorite recipes. 
 
