@@ -31,8 +31,11 @@ Before installing and running RecipeWise, ensure you have the following:
 4. Create a .env file in the project root folder and add:
     - Supabase_URL= ”https://abjgsrimmsyjgvjxezyy.supabase.co”
     - Supabase_Key= “sb_publishable_pKS7XPkqFelBFTbtlDX20w_0cPvVaj2”
-    **Note:** For security reasons, the .env file is not included in the GitHub repository because it is listed in .gitignore. The Supabase
-      credentials must be provided separately.
+  
+  > [!IMPORTANT]
+  > For security reasons, the .env file is not included in the GitHub repository because it is listed in .gitignore. The Supabase
+    credentials must be provided separately.
+
 5. Run the application: python3 main.py
 6. Open a web browser and go to: http://127.0.0.1:5001/
 7. The RecipeWise homepage should appear. You can now search for recipes, view recipe details, and save favorite recipes. 
