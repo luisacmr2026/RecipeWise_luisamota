@@ -68,7 +68,7 @@ Before installing and running RecipeWise, ensure you have the following:
 2. Click the filled-heart icon. 
 3. The recipe disappears from the list. 
 4. A notification will confirm the recipe was removed from Favorites.
-   
+   <img width="1512" height="733" alt="Favorite-Removed" src="https://github.com/user-attachments/assets/2062a96c-730c-4bca-bb70-eaa36ede37f1" />
    <img width="1502" height="760" alt="No-Favorites" src="https://github.com/user-attachments/assets/5476ebba-a02d-4790-9229-51ea8bb5b514" />
 
 
@@ -84,7 +84,7 @@ Before installing and running RecipeWise, ensure you have the following:
 - If the application does not start, verify Python 3.14 and all required packages are installed. 
 - If the webpage does not load, confirm that the Flask application is running and visit http://127.0.0.1:5001/. 
 - If recipe searches return no results, check your internet connection and try a different search term. 
-- If favorites are not saved, verify the Supabase credentials in the .env file are correct. 
+- If favorites are not being saved, verify that the Supabase credentials in the .env file are correct and that an internet connection is available.
 
  
 ## Author
