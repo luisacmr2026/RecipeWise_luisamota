@@ -52,4 +52,27 @@ RecipeWise does not require administrator privileges, local database installatio
 - If either external service becomes unavailable, portions of the application may not function correctly until service is restored.
 
 ## User Interaction and Code Walkthrough  
+The primary user flow of RecipeWise consists of four main actions: 
+- Search for recipes. 
+- View recipe details. 
+- Save recipes to Favorites. 
+- View and manage saved favorites.
+
+## Code Walkthrough
+### Recipe Search 
+#### User Flow 
+#### Code Flow 
+
+### Recipe Details 
+#### User Flow 
+#### Code Flow 
+
+### Save Favorites 
+#### User Flow 
+#### Code Flow 
+
+### Remove Favorites 
+#### User Flow 
+#### Code Flow 
+
 
