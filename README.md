@@ -16,8 +16,10 @@ RecipeWise is a Flask web application that allows users to searcg for recipes us
 
 ## Project Structure
 - main.py
+- supabase_client.py
 - docs 
     - project-spec.pdf
+    - review-document.pdf
     - sketch.pdf
 - templates
     - index.html

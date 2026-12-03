@@ -1,0 +1,8 @@
+# Non-standard Python packages required to run RecipeWise
+# Install them using:
+# pip install -r requirements.txt
+
+Flask
+requests
+supabase
+python-dotenv

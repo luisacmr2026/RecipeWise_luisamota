@@ -17,6 +17,8 @@ load_dotenv()
 url = os.getenv("Supabase_URL")
 key = os.getenv ("Supabase_Key")
 
+# Project URL for Supabase. 
+url = "https://abjgsrimmsyjgvjxezyy.supabase.co"
 # Public API key used to connect the application to Supabase.
 key = "sb_publishable_pKS7XPkqFelBFTbtlDX20w_0cPvVaj2"
 
