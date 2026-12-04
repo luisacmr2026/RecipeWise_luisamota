@@ -93,6 +93,15 @@ Remove Favorites
 - Clicking the filled heart icon for a favorited recipe from the search results page redirects the user to the Favorites page rather than immediately removing the recipe from favorites.
 
 ### Code Walkthrough
+#### Code Flow Summary
+| Feature | Main Function/Route | External Service | Output |
+|----------|----------|----------|----------|
+| Search Recipe | `search_recipes(recipe_name)` | TheMealDB API | List of matching recipes |
+| Recipe Details | `get_recipe_details(meal_id)` | TheMealDB API | Detailed recipe information |
+| Save Favorite | `save_recipe(meal_id)` | Supabase | Stores recipe in Favorites |
+| Remove Favorite | `remove_favorites(meal_id)` | Supabase | Removes recipe from Favorites |
+
+
 #### Recipe Search 
 - ##### User Flow
     <img width="700" height="1454" alt="Search-Recipe" src="https://github.com/user-attachments/assets/62224f24-107b-4017-ba41-cd82a70cafcd" />
