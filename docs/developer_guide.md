@@ -95,21 +95,53 @@ Remove Favorites
 ### Code Walkthrough
 #### Recipe Search 
 - ##### User Flow
-   - <img width="2841" height="5896" alt="Search-Recipe" src="https://github.com/user-attachments/assets/62224f24-107b-4017-ba41-cd82a70cafcd" />
-- ##### Code Flow 
-
+    <img width="700" height="1454" alt="Search-Recipe" src="https://github.com/user-attachments/assets/62224f24-107b-4017-ba41-cd82a70cafcd" />
+- ##### Code Flow
+   - The user enters a recipe name in the search bar on the home page.
+   - Flask receives the search request.
+   - The application calls the search_recipes(recipe_name) function.
+   - The function sends a request to TheMealDB API using the recipe name entered by the user.
+   - The API returns matching recipes in JSON format.
+   - The application processes the response data.
+   - Flask sends the results to the template and displays them on the page.
+     
 #### Recipe Details 
 - ##### User Flow
     <img width="1160" height="4796" alt="View_Recipe_Details_Flow" src="https://github.com/user-attachments/assets/18b79bdd-66a1-455c-93f9-111b4d009244" />
-- ##### Code Flow 
+- ##### Code Flow
+   - The user clicks a recipe card from the search results page.
+   - Flask receives the selected recipe's meal_id.
+   - The get_recipe_details(meal_id) function is called.
+   - The function sends a request to TheMealDB API using the selected meal_id.
+   - The API returns detailed recipe information in JSON format.
+   - The application extracts the recipe data from the response.
+   - Flask passes the data to recipe_details.html.
+   - The recipe details page displays the recipe name, image, ingredients, measurements, and cooking instructions
 
 #### Save Favorites 
 - ##### User Flow 
     <img width="1160" height="4524" alt="Save_Favorite_Flow" src="https://github.com/user-attachments/assets/a61e15c2-88b0-443b-8f65-083dcf806865" />
 - ##### Code Flow
+   - The user clicks the Favorite button on the recipe details page.
+   - Flask receives the selected recipe's meal_id.
+   - The save_recipe(meal_id) function is called.
+   - The function retrieves the recipe details using get_recipe_details(meal_id).
+   - The application checks the Supabase favorites table to determine whether the recipe has already been saved.
+   - If the recipe already exists, a warning message is returned and a duplicate record is not created.
+   - If the recipe does not exist, the recipe information is inserted into the Supabase favorites table.
+   - A success message is returned and the recipe becomes available on the Favorites page.
+
 #### Remove Favorites 
 - ##### User Flow
     <img width="1160" height="7080" alt="Remove_Favorite_Flow" src="https://github.com/user-attachments/assets/63c1aff4-5f55-4407-97dd-67798e383603" />
-- ##### Code Flow 
+- ##### Code Flow
+   - The user clicks the Remove button on a favorited recipe.
+   - Flask sends a POST request to the /favorites/remove/<meal_id> route.
+   - The remove_favorites(meal_id) function is called.
+   - The application deletes the matching recipe from the Supabase favorites table using the recipe's meal_id.
+   - The updated favorites list is retrieved from Supabase.
+   - The total number of saved recipes is recalculated.
+   - A success message is generated to inform the user that the recipe was removed.
+   - Flask renders favorites.html with the updated favorites list.
 
 
