@@ -53,26 +53,40 @@ RecipeWise does not require administrator privileges, local database installatio
 
 ## User Interaction and Code Walkthrough  
 The primary user flow of RecipeWise consists of four main actions: 
-- Search for recipes. 
-- View recipe details. 
-- Save recipes to Favorites. 
-- View and manage saved favorites.
+- #### Search for recipes.
+  - hola
+   
+- #### View recipe details.
+   - hola
+     
+
+- #### Save recipes to Favorites.
+   - hola
+     
+
+- #### View and manage saved favorites.
+   - hola
+     
+
 
 ## Code Walkthrough
 ### Recipe Search 
-#### User Flow 
-#### Code Flow 
+- #### User Flow
+   - <img width="2841" height="5896" alt="Search-Recipe" src="https://github.com/user-attachments/assets/62224f24-107b-4017-ba41-cd82a70cafcd" />
+- #### Code Flow 
 
 ### Recipe Details 
-#### User Flow 
-#### Code Flow 
+- #### User Flow
+    <img width="1160" height="4796" alt="View_Recipe_Details_Flow" src="https://github.com/user-attachments/assets/18b79bdd-66a1-455c-93f9-111b4d009244" />
+- #### Code Flow 
 
 ### Save Favorites 
-#### User Flow 
-#### Code Flow 
-
+- #### User Flow 
+    <img width="1160" height="4524" alt="Save_Favorite_Flow" src="https://github.com/user-attachments/assets/a61e15c2-88b0-443b-8f65-083dcf806865" />
+- #### Code Flow
 ### Remove Favorites 
-#### User Flow 
-#### Code Flow 
+- #### User Flow
+    <img width="1160" height="7080" alt="Remove_Favorite_Flow" src="https://github.com/user-attachments/assets/63c1aff4-5f55-4407-97dd-67798e383603" />
+- #### Code Flow 
 
 
