@@ -54,27 +54,43 @@ RecipeWise does not require administrator privileges, local database installatio
 ## User Interaction and Code Walkthrough  
 The primary user flow of RecipeWise consists of four main actions: 
 ### User Interaction
-- #### Search for recipes.
-  - Users enter a search keyword (input string).
-  - RecipeWise sends the search keyword to TheMealDB API.
-  - TheMealDB returns recipe data.
-  - RecipeWise displays the search results to the user (output). 
+#### <ins> Search for recipes. </ins>
+   1. Launch the RecipeWise application.
+   2. Enter a recipe name, ingredient, or keyword in the search bar.
+   3. Click Search.
+   4. Browse the list of matching recipes returned by TheMealDB API.
+
+#### <ins> View recipe details. </ins>
+   1. Select a recipe from the search results.
+   2. Review the recipe information, including:
+      - Recipe image
+      - Recipe name
+      - Area/Cuisine
+      - Ingredients
+      - Cooking instructions
+
+#### <ins> Save recipes to Favorites. </ins>
+   1. Open a recipe's detail page.
+   2. Click the Add to Favorite button.
+   3. The recipe is saved to the user's favorites list in Supabase.
+   4. The application automatically navigates to the Favorites page.
+     
+#### <ins> View and manage saved favorites. </ins>
+View Favorites
+   1. Open the Favorites page.
+   2. Browse all previously saved recipes.
+   3. Select any recipe to view its details.
    
-- #### View recipe details.
-   - hola
-     
+Remove Favorites
+   1. Open the Favorites page.
+   2. Locate the recipe to be removed.
+   3. Click the remove/unfavorite option.
+   4. The recipe is deleted from the favorites list and no longer appears on the page.
 
-- #### Save recipes to Favorites.
-   - User selects saved recipe.
-   - RecipeWise retrieves the user ID and recipe ID.
-   - RecipeWise sends the information to Supabase.
-   - Supabase stores information (user ID and recipe ID).
-   - The recipe ID is used to retrieve the saved recipe list.  
-     
-- #### View and manage saved favorites.
-   - hola
-     
-
+#### Known User Flow Limitations
+- After a recipe is added to favorites, the application automatically redirects the user to the Favorites page.
+- Recipe instructions may appear with different formatting because instruction data is provided directly by TheMealDB and varies between recipes.
+- Clicking the filled heart icon for a favorited recipe from the search results page redirects the user to the Favorites page rather than immediately removing the recipe from favorites.
 
 ### Code Walkthrough
 #### Recipe Search 
