@@ -153,4 +153,9 @@ Remove Favorites
    - A success message is generated to inform the user that the recipe was removed.
    - Flask renders favorites.html with the updated favorites list.
 
+### Known Issues
+#### Minor
+#### Major 
+
+### Future Work 
 
