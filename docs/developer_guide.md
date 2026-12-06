@@ -154,7 +154,7 @@ Remove Favorites
    - Flask renders favorites.html with the updated favorites list.
 
 ### Known Issues and Limitations
-#### Minor
+#### Minor Issues
 Recipe Instruction Formatting
 - Recipe instructions are retrieved directly from TheMealDB API. Because formatting varies between recipes, some instructions may appear inconsistently formatted.
 
@@ -164,7 +164,33 @@ Favorites Navigation Behavior
 Favorites Removal from Search Results
 - Recipes that have already been favorited are indicated with a filled heart icon in the search results. Clicking this icon does not remove the recipe from favorites. Instead, the user is redirected to the Favorites page and informed that the recipe has already been saved. Users must remove recipes directly from the Favorites page.
 
-#### Major 
+#### Major Limitations
+<ins> Dependence on External Services </ins>
+- RecipeWise relies on both TheMealDB API and Supabase services. If either service is unavailable, has connectivity issues, or returns unexpected data, features may not work correctly.
+
+<ins> Internet Connection Requirement </ins>
+- The application requires an active internet connection to retrieve recipe information from TheMealDB and to access favorites stored in Supabase. Offline functionality is not currently supported.
+
+<ins> Recipe Availability </ins>
+- RecipeWise can only display recipes that exist within TheMealDB database. Searches for recipes that are not available through the API will return no results.
 
 ### Future Work 
+Enhancements that could improve the functionality and user experience of RecipeWise in future versions of the application.
 
+<ins> Improved Favorites Management </ins>
+- Allow users to add and remove recipes directly from the search results page without being redirected to the Favorites page.
+
+<ins> Enhanced Navigation Flow </ins>
+- Provide users with the option to remain on the Recipe Details page after saving a favorite recipe, creating a smoother browsing experience.
+
+<ins> Recipe Filtering and Sorting </ins>
+- Integrate filtering options such as cuisine type, meal category, and ingredient-based searches to help users find recipes more efficiently.(Nice to have)
+
+<ins> Improved Instruction Formatting </ins>
+- Process recipe instructions before display to provide a more consistent and readable layout regardless of how the information is returned by TheMealDB API.
+
+<ins> Additional Recipe Information </ins>
+- Integrate external nutrition APIs to provide nutritional information, calorie counts, and dietary indicators for recipes when available.
+
+## Author
+Luisa Carolina Mota Romero
