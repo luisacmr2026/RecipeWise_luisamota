@@ -153,8 +153,17 @@ Remove Favorites
    - A success message is generated to inform the user that the recipe was removed.
    - Flask renders favorites.html with the updated favorites list.
 
-### Known Issues
+### Known Issues and Limitations
 #### Minor
+Recipe Instruction Formatting
+- Recipe instructions are retrieved directly from TheMealDB API. Because formatting varies between recipes, some instructions may appear inconsistently formatted.
+
+Favorites Navigation Behavior
+- When a user saves a recipe to their favorites, the application automatically redirects them to the Favorites page. While this confirms that the recipe was successfully saved, it interrupts the user's browsing flow by taking them away from the Recipe Details page.
+
+Favorites Removal from Search Results
+- Recipes that have already been favorited are indicated with a filled heart icon in the search results. Clicking this icon does not remove the recipe from favorites. Instead, the user is redirected to the Favorites page and informed that the recipe has already been saved. Users must remove recipes directly from the Favorites page.
+
 #### Major 
 
 ### Future Work 
